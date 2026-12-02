@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbot | El Buen Mandado</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <main class="chatbot">
+
+        <!-- Encabezado del chatbot -->
+        <header class="chat-header">
+            <span class="bot-icon" aria-hidden="true">🤖</span>
+            <div>
+                <h1>El Buen Mandado</h1>
+                <p>Asistente virtual</p>
+            </div>
+        </header>
+
+        <!-- Área de mensajes -->
+        <div id="chat-messages" class="chat-messages" role="log">
+            <div class="message bot-message">
+                ¡Hola! Bienvenido a El Buen Mandado.
+                ¿En qué puedo ayudarte?
+            </div>
+        </div>
+
+        <!-- Formulario para enviar mensajes -->
+        <form id="chat-form" class="chat-form">
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Escribe un mensaje..."
+                aria-label="Escribe tu mensaje"
+                autocomplete="off"
+                required
+            >
+            <button type="submit" id="send-button">
+                Enviar
+            </button>
+        </form>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
